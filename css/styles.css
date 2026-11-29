@@ -112,6 +112,17 @@ main h3 {
 }
 
 /* Style rules for footer */
+.social {
+    text-align: center;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 0.85em;
+    max-size: 15%;
+}
+
+.logo {
+    max-size: 15%;
+}
 
 footer {
     text-align: center;
@@ -126,16 +137,6 @@ footer p {
     font-family: "Smooch Sans", sans-serif;
 }
 
-.social {
-    text-align: center;
-    display: inline-block;
-    text-decoration: none;
-    font-size: 0.85em;
-}
-
-.logo {
-    max-size: 15%;
-}
 
 /* Tablet styles */
 
