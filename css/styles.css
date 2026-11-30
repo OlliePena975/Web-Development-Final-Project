@@ -112,16 +112,15 @@ main h3 {
 }
 
 /* Style rules for footer */
+.logo {
+    max-size: 15%;
+}
+
 .social {
     text-align: center;
     display: inline-block;
     text-decoration: none;
     font-size: 0.85em;
-    max-size: 15%;
-}
-
-.logo {
-    max-size: 15%;
 }
 
 footer {
