@@ -27,8 +27,8 @@ figcaption {
 }
 
 
-/* Style Rules for header */
-header {
+/* Style Rules for header and nav */
+#bar {
     position: -webkit-sticky;
     position: sticky;
     top: 0;
@@ -37,18 +37,16 @@ header {
     display: inline-block;
 }
 
-header h1 {
-    color: #101a2d;
-    text-align: center;
-    font-size: 1.5em;
-    font-family: "Black Ops One", system-ui;
+header {
+    margin: 1em;
 }
 
-/* Style Rules for navigation */
-nav {
-    background-color: #6b8bd6;
-    padding: 1%;
-    margin-bottom: 1%;
+header h1 {
+    color: #101a2d;
+    font-size: 2em;
+    font-family: "Black Ops One", system-ui;
+    padding: 1em;
+    text-decoration: none;
 }
 
 nav ul {
@@ -57,18 +55,14 @@ nav ul {
 }
 
 nav li {
-    font-size: 1.5em;
+    font-size: 1em;
     font-family: Verdana, Arial, sans-serif;
     font-weight: bold;
     border-top: 1px solid #e3eaf8;
-    
-}
-
-nav li {
-    display: inline-block;
     font-size: 1.5em;
     font-family: Verdana, Arial, sans-serif;
     font-weight: bold;
+    
 }
 
 nav li a {
