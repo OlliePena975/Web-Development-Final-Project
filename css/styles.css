@@ -28,7 +28,7 @@ figcaption {
 
 
 /* Style Rules for header and nav */
-#bar {
+/* #bar {
     position: -webkit-sticky;
     position: sticky;
     top: 0;
@@ -69,7 +69,7 @@ nav li a {
     color: #e3eaf8;
     padding: 0.5em 2em;
     text-decoration: none;
-}
+} */
 
 /* Style rules for main content */
 
@@ -141,8 +141,8 @@ footer p {
         font-size: 18px;
     }
 
-    /* Style rules for header */
-    header {
+    /* Style rules for header and nav*/
+    /* header {
         position: relative;
         top: auto;
         text-align: center;
@@ -156,8 +156,6 @@ footer p {
         font-size: 2em;
         font-family: "Black Ops One", system-ui;
     }
-
-    /* Style rules for nav */
     
     nav {
         background-color: #6b8bd6;
@@ -186,7 +184,7 @@ footer p {
     nav a:hover {
         color: #4f6cb0;
         background-color: #e3eaf8;
-    }
+    } */
 
     /* Other */
 
@@ -209,8 +207,8 @@ footer p {
         font-size: 20px;
     }
 
-    /* Style rules for header */
-
+    /* Style rules for header and nav*/
+/* 
     header {
         position: relative;
         top: auto;
@@ -226,8 +224,6 @@ footer p {
         font-family: "Black Ops One", system-ui;
         color: #101a2d;
     }
-
-    /* Style rules for navigation */
 
     nav {
         background-color: #6b8bd6;
@@ -256,7 +252,7 @@ footer p {
     nav a:hover {
         color: #4f6cb0;
         background-color: #e3eaf8;
-    }
+    } */
 
     /* Other */
 

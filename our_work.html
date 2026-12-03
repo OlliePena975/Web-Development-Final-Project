@@ -4,6 +4,7 @@
     <title> Amazon Conservation </title>
     <meta charset "utf-8">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="scripts/script.js" defer></script>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,24 +19,47 @@
 
 <body>
    <div id="Container"></div>
-        <header>
-            <h1>Amazon Conservation</h1>
-        </header>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about_us.html">About Us</a></li>
-                <li><a href="the_problem.html">Why should you care?</a></li>
-                <li><a href="the_amazon.html">The Amazon</a></li>
-                <li><a href="support_us.html">Support Us</a></li>
-                <li><a href="contact_us.html">Contact us</a></li>
-            </ul>
+        <!-- Bootstrap Navigation bar -->
+        <nav class="navbar navbar-expand-sm navbar-light sticky-top" style="background-color: #34a04f;">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/instagram_logo.png" width="30" height="30" class="d-inline-block align-top" alt="">
+                Amazon Conservation
+            </a>
+        
+            <!-- Hamburger menu -->
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        
+        <!-- Nav links -->
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="about_us.html" class="nav-link text-primary px-3">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="why_care.html" class="nav-link text-primary px-3">Why Care?</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="get_involved.html" class="nav-link text-primary px-3">Get Involved</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="our_work.html" class="nav-link text-primary px-3">Our Work</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link text-primary px-3">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact_us.html" class="nav-link text-primary px-3">Contact Us</a>
+                    </li>    
+                </ul>
+            </div>  
         </nav>
+   
 
         <main>
 
-            <h1>Why Should You care?</h1>
+            <h1>Our Work</h1>
 
             <div></div>
 
@@ -66,9 +90,9 @@
         <footer>
             <p>info@amazonconservation.org</p>
             <div class="social">
-                <a href="https://www.facebook.com" target="_blank"><img src="images/facebook_logo.png" alt="Facebook logo"></a>
-                <a href="https://x.com/" target="_blank"><img src="images/x_logo.png" alt="X or twitter logo"></a>
-                <a href="https://www.instagram.com/" target="_blank"><img src="images/instagram_logo.png" alt="Instagram Logo"></a>
+                <a href="https://www.facebook.com" target="_blank"><img src="images/facebook_logo.png" alt="Facebook logo" class="logo"></a>
+                <a href="https://x.com/" target="_blank"><img src="images/x_logo.png" alt="X or twitter logo" class="logo"></a>
+                <a href="https://www.instagram.com/" target="_blank"><img src="images/instagram_logo.png" alt="Instagram Logo" class="logo"></a>
             </div>
         </footer>
 
