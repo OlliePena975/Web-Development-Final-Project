@@ -7,128 +7,128 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Style rules for mobile viewport */
 
-/* Style rules for body and img */
-body {
-    background-color: #F0F8FF;
-}
+    /* Style rules for body and img */
+    body {
+        background-color: #F0F8FF;
+    }
 
-img {
-    width: 70%; 
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
+    img {
+        width: 70%; 
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
 
-figcaption {
-    text-align: center;
-    color: #f28b0c;
-    text-decoration: none;
-    font-family: "Smooch Sans", sans-serif;
-}
+    figcaption {
+        text-align: center;
+        color: #f28b0c;
+        text-decoration: none;
+        font-family: "Smooch Sans", sans-serif;
+    }
 
 
-/* Style Rules for header and nav */
-/* #bar {
-    position: -webkit-sticky;
-    position: sticky;
-    top: 0;
-    padding: 3%;
-    background-color:  #2f8444;
-    display: inline-block;
-}
+    /* Style Rules for header and nav */
+    /* #bar {
+        position: -webkit-sticky;
+        position: sticky;
+        top: 0;
+        padding: 3%;
+        background-color:  #2f8444;
+        display: inline-block;
+    }
 
-header {
-    margin: 1em;
-}
+    header {
+        margin: 1em;
+    }
 
-header h1 {
-    color: #101a2d;
-    font-size: 2em;
-    font-family: "Black Ops One", system-ui;
-    padding: 1em;
-    text-decoration: none;
-}
+    header h1 {
+        color: #101a2d;
+        font-size: 2em;
+        font-family: "Black Ops One", system-ui;
+        padding: 1em;
+        text-decoration: none;
+    }
 
-nav ul {
-    list-style-type: none;
-    text-align: center;
-}
+    nav ul {
+        list-style-type: none;
+        text-align: center;
+    }
 
-nav li {
-    font-size: 1em;
-    font-family: Verdana, Arial, sans-serif;
-    font-weight: bold;
-    border-top: 1px solid #e3eaf8;
-    font-size: 1.5em;
-    font-family: Verdana, Arial, sans-serif;
-    font-weight: bold;
-    
-}
+    nav li {
+        font-size: 1em;
+        font-family: Verdana, Arial, sans-serif;
+        font-weight: bold;
+        border-top: 1px solid #e3eaf8;
+        font-size: 1.5em;
+        font-family: Verdana, Arial, sans-serif;
+        font-weight: bold;
+        
+    }
 
-nav li a {
-    color: #e3eaf8;
-    padding: 0.5em 2em;
-    text-decoration: none;
-} */
+    nav li a {
+        color: #e3eaf8;
+        padding: 0.5em 2em;
+        text-decoration: none;
+    } */
 
-/* Style rules for main content */
+    /* Style rules for main content */
 
-#container {
-}
+    #container {
+    }
 
-main {
-    padding: 2%;
-    font-family: Geneva, Arial, sans-serif;
-    overflow: auto;
-}
+    main {
+        padding: 2%;
+        font-family: Geneva, Arial, sans-serif;
+        overflow: auto;
+    }
 
-main h1 {
-    padding-top: 2%;
-    font-size: 2.25em;
-    text-align: center;
-}
+    main h1 {
+        padding-top: 2%;
+        font-size: 2.25em;
+        text-align: center;
+    }
 
-main p {
-    font-size: 1.25em;
-    text-align: center;
-}
+    main p {
+        font-size: 1.25em;
+        text-align: center;
+    }
 
-main h2 {
-    padding-top: 2%;
-    font-size: 2em;
-    text-align: center;
-}
+    main h2 {
+        padding-top: 2%;
+        font-size: 2em;
+        text-align: center;
+    }
 
-main h3 {
-    padding-top: 2%;
-    font-size: 2em;
-    text-align: center;
-}
+    main h3 {
+        padding-top: 2%;
+        font-size: 2em;
+        text-align: center;
+    }
 
-/* Style rules for footer */
-.logo {
-    max-size: 15%;
-}
+    /* Style rules for footer */
+    .logo {
+        max-size: 15%;
+    }
 
-.social {
-    text-align: center;
-    display: inline-block;
-    text-decoration: none;
-    font-size: 0.85em;
-}
+    .social {
+        text-align: center;
+        display: inline-block;
+        text-decoration: none;
+        font-size: 0.85em;
+    }
 
-footer {
-    text-align: center;
-    font-size: 1em;
-    color: #F0F8FF;
-    padding: 1% 0%;
-}
+    footer {
+        text-align: center;
+        font-size: 1em;
+        color: #F0F8FF;
+        padding: 1% 0%;
+    }
 
-footer p {
-    color: #f28b0c;
-    text-decoration: none;
-    font-family: "Smooch Sans", sans-serif;
-}
+    footer p {
+        color: #f28b0c;
+        text-decoration: none;
+        font-family: "Smooch Sans", sans-serif;
+    }
 
 
 /* Tablet styles */
