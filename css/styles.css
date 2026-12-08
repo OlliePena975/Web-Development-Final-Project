@@ -35,6 +35,9 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .custom-nav .navbar-brand {
         padding-left: 1em;
         font-family: "Lilita One", sans-serif;
+        font-size: 1.5em;
+        color: black;
+
     }
 
     .custom-nav img {
@@ -53,10 +56,9 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .custom-nav .nav-link:hover {
         color: #fb7e2e;
-        font-style: italic;
     }
 
-    .on-page-indicator {
+    .navbar .on-page-indicator {
         text-decoration: underline;
     }
 
