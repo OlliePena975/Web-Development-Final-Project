@@ -34,7 +34,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     
     .custom-nav .navbar-brand {
         padding-left: 1em;
-        font-family: "Black Ops One", system-ui;
+        font-family: "Lilita One", sans-serif;
     }
 
     .custom-nav img {
@@ -43,7 +43,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
     
     .custom-nav .nav-item {
-        font-weight: bold;
+        font-family: "Anton", sans-serif;
+        white-space: nowrap;
     }
 
     .custom-nav .nav-link {
@@ -52,53 +53,13 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .custom-nav .nav-link:hover {
         color: #fb7e2e;
+        font-style: italic;
     }
 
-
-
-
-    /* #bar {
-        position: -webkit-sticky;
-        position: sticky;
-        top: 0;
-        padding: 3%;
-        background-color:  #2f8444;
-        display: inline-block;
+    .on-page-indicator {
+        text-decoration: underline;
     }
 
-    header {
-        margin: 1em;
-    }
-
-    header h1 {
-        color: #101a2d;
-        font-size: 2em;
-        font-family: "Black Ops One", system-ui;
-        padding: 1em;
-        text-decoration: none;
-    }
-
-    nav ul {
-        list-style-type: none;
-        text-align: center;
-    }
-
-    nav li {
-        font-size: 1em;
-        font-family: Verdana, Arial, sans-serif;
-        font-weight: bold;
-        border-top: 1px solid #e3eaf8;
-        font-size: 1.5em;
-        font-family: Verdana, Arial, sans-serif;
-        font-weight: bold;
-        
-    }
-
-    nav li a {
-        color: #e3eaf8;
-        padding: 0.5em 2em;
-        text-decoration: none;
-    } */
 
     /* Style rules for main content */
 
