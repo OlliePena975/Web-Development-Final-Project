@@ -28,6 +28,35 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 
     /* Style Rules for header and nav */
+    .custom-nav {
+        background-color: #34a04f;
+    }
+    
+    .custom-nav .navbar-brand {
+        padding-left: 1em;
+        font-family: "Black Ops One", system-ui;
+    }
+
+    .custom-nav img {
+        width: 10%;
+        height: 10%;
+    }
+    
+    .custom-nav .nav-item {
+        font-weight: bold;
+    }
+
+    .custom-nav .nav-link {
+        color: #f9fafc;
+    }
+
+    .custom-nav .nav-link:hover {
+        color: #fb7e2e;
+    }
+
+
+
+
     /* #bar {
         position: -webkit-sticky;
         position: sticky;
@@ -73,8 +102,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     /* Style rules for main content */
 
-    #container {
-    }
 
     main {
         padding: 2%;
