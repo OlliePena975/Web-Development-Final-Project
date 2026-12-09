@@ -135,15 +135,19 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         background-color: #11457a;
         color: #f9fafc;
         font-family: "Smooch Sans", sans-serif;
-        white-space: nowrap;
+        padding-left: 1em;
+    }
+
+    .footer-grid {
+
     }
 
     footer .logo {
-        display: inline-block;
+        display: flex;
         padding-left: 1em;
         font-family: "Lilita One", sans-serif;
         font-size: 1.5em;
-        color: black;
+        color: #fe7f2d;
     }
 
     footer img {
