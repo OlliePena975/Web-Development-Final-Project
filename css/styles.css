@@ -25,7 +25,43 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-decoration: none;
         font-family: "Smooch Sans", sans-serif;
     }
+    /*Style rules for headshot images */
+.team-grid {
+  display: grid;
+  gap: 1.5em;
+  grid-template-columns: 1fr;
+  margin-top: 2em;
+}
 
+.team-card {
+  text-align: center;
+  padding: 1.5em;
+  background: #fff;
+  border-radius: 0.5em;
+  border-top: 0.25em solid var(--accent-color);
+}
+
+.team-card img {
+  width: 10em;
+  height: 10em;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1em;
+}
+
+.team-card h3 {
+  margin: 0 0 0.25em;
+}
+
+.team-role {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Tablet and up */
+@media (min-width: 37.5em) {
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
+}
 
     /* Style Rules for header and nav */
     .custom-nav {
