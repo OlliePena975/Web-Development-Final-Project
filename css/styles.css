@@ -133,6 +133,9 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     footer {
         background-color: #11457a;
+        color: #f9fafc;
+        font-family: "Smooch Sans", sans-serif;
+        white-space: nowrap;
     }
 
     footer .logo {
@@ -159,22 +162,30 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     footer .quick-links ul {
         font-family: "Anton", sans-serif;
-        white-space: nowrap;
-        list-style: none;
+        list-style-type: none;
+        display: flex;
     }
 
     footer .quick-links li {
         font-family: "Anton", sans-serif;
-        color: #f9fafc;
+        padding-right: 1em;
     }
 
     footer .quick-links li a {
         text-decoration: none;
     }
 
-    footer p {
-        color: #f9fafc;
-        font-family: "Smooch Sans", sans-serif;
+    footer ul {
+        list-style-type: none;
+        display: flex;
+    }
+
+    footer li {
+        padding-right: 1em;
+    }
+
+    footer li a {
+        text-decoration: none;
     }
 
 
