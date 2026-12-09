@@ -141,11 +141,17 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     footer img {
         height: 10%;
         width: 10%;
+        margin-left: revert;
+        margin-right: revert;
     }
 
     footer ul {
         list-style-type: none;
         display: flex;
+    }
+
+    footer li {
+        padding-right: 1em;
     }
 
     footer li a {
@@ -181,13 +187,14 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     footer .quick-links ul {
-        font-family: "Anton", sans-serif;
+        white-space: nowrap;
         list-style-type: none;
-        display: flex;
     }
 
     footer .quick-links li {
         font-family: "Anton", sans-serif;
+        margin-right: 1em;
+        color: #f9fafc;
     }
 
     footer .quick-links li a {
