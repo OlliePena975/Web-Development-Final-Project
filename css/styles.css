@@ -31,7 +31,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
   gap: 1em;
   grid-template-columns: repeat(3, 1fr;
   margin-top: 2em;
-  outline: 4px solid red;
 }
 
 .team-card {
