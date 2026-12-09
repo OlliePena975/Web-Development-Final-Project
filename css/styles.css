@@ -138,8 +138,18 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         padding-left: 1em;
     }
 
-    .footer-grid {
+    footer img {
+        height: 10%;
+        width: 10%;
+    }
 
+    footer ul {
+        list-style-type: none;
+        display: flex;
+    }
+
+    footer li a {
+        text-decoration: none;
     }
 
     footer .logo {
@@ -150,14 +160,20 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         color: #fe7f2d;
     }
 
-    footer img {
+    footer .logo img {
         height: 10%;
         width: 10%;
     }
 
     footer .social {
-        display: inline-block;
+        display: flex;
+        padding-right: .5em;
         text-decoration: none;
+    }
+
+    footer .social img {
+        height: 10%;
+        width: 10%;
     }
 
     footer .quick-links {
@@ -172,23 +188,9 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     footer .quick-links li {
         font-family: "Anton", sans-serif;
-        padding-right: 1em;
     }
 
     footer .quick-links li a {
-        text-decoration: none;
-    }
-
-    footer ul {
-        list-style-type: none;
-        display: flex;
-    }
-
-    footer li {
-        padding-right: 1em;
-    }
-
-    footer li a {
         text-decoration: none;
     }
 
