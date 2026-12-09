@@ -135,7 +135,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         background-color: #11457a;
         color: #f9fafc;
         font-family: "Smooch Sans", sans-serif;
-        padding-left: 1em;
+        padding: 1em 1em .5em 1em;
     }
 
     footer img {
@@ -148,6 +148,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     footer ul {
         list-style-type: none;
         display: flex;
+        padding-left: 0;
+        margin-bottom: 0;
     }
 
     footer li {
@@ -160,10 +162,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     footer .logo {
         display: flex;
-        padding-left: 1em;
         font-family: "Lilita One", sans-serif;
         font-size: 1.5em;
         color: #fe7f2d;
+        width: 50%;
     }
 
     footer .logo img {
@@ -173,13 +175,13 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     footer .social {
         display: flex;
-        padding-right: .5em;
         text-decoration: none;
     }
 
-    footer .social img {
-        height: 10%;
+    footer .social a {
         width: 10%;
+        height: 10%;
+        margin-bottom: 1em;
     }
 
     footer .quick-links {
@@ -189,16 +191,24 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     footer .quick-links ul {
         white-space: nowrap;
         list-style-type: none;
+        font-size: .8em;
     }
 
     footer .quick-links li {
         font-family: "Anton", sans-serif;
-        margin-right: 1em;
-        color: #f9fafc;
     }
 
     footer .quick-links li a {
-        text-decoration: none;
+        color: #f9fafc;
+        font-size: 0.75em;
+    }
+
+    .footer-grid {
+        flex-direction: column;
+    }
+
+    .footer-right-column {
+        text-align: left;
     }
 
 
@@ -240,6 +250,20 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     /* Style rules for header and nav*/
 
+    /* Style rules for footer */
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* Two equal-width columns */
+    }
+
+    .footer-left-column {
+        text-align: left;
+    }
+
+    .footer-right-column {
+        text-align: right;
+    }
 
     /* Other */
 
