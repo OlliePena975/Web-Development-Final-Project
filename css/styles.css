@@ -96,6 +96,12 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-decoration: underline;
     }
 
+    /* Style rules for video media */
+
+    .video-wrapper {
+        display: flex;
+        justify-content: center;
+    }
 
     /* Style rules for main content */
 
