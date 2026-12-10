@@ -70,15 +70,7 @@
                 <figcaption>Image placeholder</figcaption>
             </figure>
             
-            <p>lorem ipsum dolor sit amet consectetur adipiscing elit consequatur amet possimus placeat culpa consequatur corrupti qui esse cupiditate harum esse placeat commodo sint enim est excepturi in exercitation cillum occaecat deleniti consequatur aute rerum optio et culpa nisi amet voluptatum in nostrud commodo reprehenderit soluta nam esse similique et ullamco</p>
-
-            <p>lorem ipsum dolor sit amet consectetur adipiscing elit consequatur amet possimus placeat culpa consequatur corrupti qui esse cupiditate harum esse placeat commodo sint enim est excepturi in exercitation cillum occaecat deleniti consequatur aute rerum optio et culpa nisi amet voluptatum in nostrud commodo reprehenderit soluta nam esse similique et ullamco</p>
-
-            <h2>Lorum Ipsum</h2>
-            
-            <p>lorem ipsum dolor sit amet consectetur adipiscing elit consequatur amet possimus placeat culpa consequatur corrupti qui esse cupiditate harum esse placeat commodo sint enim est excepturi in exercitation cillum occaecat deleniti consequatur aute rerum optio et culpa nisi amet voluptatum in nostrud commodo reprehenderit soluta nam esse similique et ullamco</p>
-
-            <figure>
+              <figure>
                 <img src="images/image_placeholder.jpg" alt="placeholder image">
                 <figcaption>Image placeholder</figcaption>  
             </figure>
@@ -128,7 +120,55 @@
                     </ul>
                 </div>
             </div>
+    <form class="contact-form" action="#" method="post">
 
+    <fieldset>
+        <legend>Your Information</legend>
+
+        <label for="first-name">First name*</label>
+        <input type="text" id="first-name" name="first-name" required>
+
+        <label for="last-name">Last name*</label>
+        <input type="text" id="last-name" name="last-name" required>
+
+        <label for="email">Email address*</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="zip">ZIP code</label>
+        <input type="text" id="zip" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5">
+    </fieldset>
+
+    <fieldset>
+        <legend>Your Message</legend>
+
+        <label for="organization">Organization (optional)</label>
+        <input type="text" id="organization" name="organization">
+
+        <label for="subject">Subject*</label>
+        <input type="text" id="subject" name="subject" required>
+
+        <label for="contact-date">Best date to reach you</label>
+        <input type="date" id="contact-date" name="contact-date">
+
+        <label for="reason">Reason for contacting us</label>
+        <select id="reason" name="reason">
+            <option value="">Choose one</option>
+            <option>General question</option>
+            <option>Volunteering</option>
+            <option>Donations</option>
+            <option>Partnerships</option>
+            <option>Media inquiry</option>
+        </select>
+
+        <label for="message">Message*</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+    </fieldset>
+
+    <button type="submit" class="btn-submit">Submit</button>
+</form>
             <hr style="font-weight: bold; color: #f9fafc;">
 
             <div class="footer-grid">
