@@ -237,6 +237,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         min-height: 44px;
         min-width: 44px;
     }
+
+
 }
 
 /* Desktop styles (1025px and up) */
@@ -263,6 +265,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .footer-right-column {
         text-align: right;
+    }
+
+    footer .quick-links ul {
+        justify-content: flex-end;
     }
 
     /* Other */
