@@ -101,8 +101,18 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .video-wrapper {
         display: flex;
         justify-content: center;
+        width: 100%;
+        max-width: 50em;
+        margin: 1.5em auto;
     }
 
+    .video-wrapper iframe {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        border: 0;
+    }
     /* Style rules for main content */
 
 
