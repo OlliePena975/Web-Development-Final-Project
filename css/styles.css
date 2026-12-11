@@ -115,13 +115,13 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
     
     main {
-        padding: 2%;
+        padding: 2em 0em 2em 0em;
         font-family: Geneva, Arial, sans-serif;
         overflow: auto;
     }
 
     main h1 {
-        padding: 2em;
+        padding: 1em;
         font-size: 2.25em;
         text-align: center;
         font-family: "Anton", sans-serif;
@@ -151,6 +151,23 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .triple-column {
         flex-direction: column;
+        padding: 3em 2em;
+        gap: 1.5em;
+    }
+
+    .button {
+        display: inline-block;
+        padding: 1em 2em;
+        background-color: #fe7f2d;
+        color: white;
+        text-decoration: none;
+        border-radius: .5em;
+
+    }
+
+    .button:hover {
+        background-color: white;
+        color: #fe7f2d;
     }
 
     /* Style rules for footer */
@@ -231,9 +248,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         flex-direction: column;
     }
 
-    .footer-right-column {
-        text-align: left;
-    }
+
 
 
 /* Tablet styles */
@@ -246,6 +261,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     body {
         font-size: 18px;
+    }
+
+    main h1 {
+        padding: 2em 1em 1em;
     }
 
     /* Style rules for header and nav*/
@@ -268,6 +287,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         font-size: 20px;
     }
 
+    main h1 {
+        padding: 2em 1em 1em;
+    }
+
     .double-column {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -285,8 +308,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .triple-column {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        gap: 1em;
-        padding: 2em;
+        gap: 1.5em;
     }
 
     .triple-1st-col {
