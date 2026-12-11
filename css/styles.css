@@ -7,25 +7,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Style rules for mobile viewport */
 
-    /* Style rules for body and img */
-    body {
-        background-color: #F0F8FF;
-    }
-
-    img {
-        width: 70%; 
-        display: block;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    figcaption {
-        text-align: center;
-        color: #f28b0c;
-        text-decoration: none;
-        font-family: "Smooch Sans", sans-serif;
-    }
-
     /*Style rules for headshot images */
     .team-grid {
         display: grid;
@@ -115,7 +96,24 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
     /* Style rules for main content */
 
+    body {
+        background-color: #F0F8FF;
+    }
 
+    img {
+        width: 70%; 
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    figcaption {
+        text-align: center;
+        color: #f28b0c;
+        text-decoration: none;
+        font-family: "Smooch Sans", sans-serif;
+    }
+    
     main {
         padding: 2%;
         font-family: Geneva, Arial, sans-serif;
@@ -128,21 +126,28 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-align: center;
     }
 
-    main p {
-        font-size: 1.25em;
-        text-align: center;
-    }
-
     main h2 {
         padding-top: 2%;
         font-size: 2em;
         text-align: center;
     }
 
-    main h3 {
-        padding-top: 2%;
-        font-size: 2em;
+    main p {
+        font-size: 1.25em;
         text-align: center;
+    }
+
+    .double-column {
+        flex-direction: column;
+    }
+
+    .triple-column {
+        flex-direction: column;
+    }
+
+    .blue-background {
+        background-color: #11457a;
+        color: #f9fafc;
     }
 
     /* Style rules for footer */
@@ -245,28 +250,54 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     /* Other */
 
-    .grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    button, a.btn {
-        min-height: 44px;
-        min-width: 44px;
-    }
-
 
 }
 
 /* Desktop styles (1025px and up) */
 @media screen and (min-width: 1025px) {
-    
-    /* Style rules for body and img */
-    
+
+    /* Style rules for header and nav*/
+
+
+    /* Style rules for main */
+
     body {
         font-size: 20px;
     }
 
-    /* Style rules for header and nav*/
+    .double-column {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1em;
+        align-items: start;
+    }
+
+    .double-left-col {
+        grid-column: 1;
+    }
+
+    .double-right-col {
+        grid-column: 2;
+    }
+
+    .triple-column {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1em;
+        align-items: start;
+    }
+
+    .triple-1st-col {
+        grid-column: 1;
+    }
+
+    .triple-2nd-col {
+        grid-column: 2;
+    }
+
+    .triple-3rd-col {
+        grid-column: 3;
+    }
 
     /* Style rules for footer */
 
@@ -281,23 +312,11 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .footer-right-column {
         text-align: right;
-    }
-
-    footer .quick-links ul {
         justify-content: flex-end;
     }
 
     /* Other */
 
-    .grid {
-        grid-template-columns: repeat(3, 1fr);
-        max-width: 1200px;
-        margin: 0 auto;
-    }
-
-    .card:hover {
-        transform: translateY(-2px);
-    }
 }
 
 
