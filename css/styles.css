@@ -153,11 +153,12 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         flex-direction: column;
         padding: 3em 2em;
         gap: 1.5em;
+        text-align: center;
     }
 
     .button {
         display: inline-block;
-        padding: 1em 2em;
+        padding: .25em;
         background-color: #fe7f2d;
         color: white;
         text-decoration: none;
