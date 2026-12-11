@@ -160,6 +160,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
         gap: 20px;
+        text-align: center;
     }
 
 
