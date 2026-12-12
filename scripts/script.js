@@ -33,7 +33,13 @@ function pic3() {
 
 function armadillo() {
     var text = document.getElementById("armadillo");
+
+    if (text.textContent === "Giant Armadillo") {
+    text.textContent = "";
+    } 
+    else {
     text.textContent = "Giant Armadillo";
+    }
 }
 
 function jaguar() {
