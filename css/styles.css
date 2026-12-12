@@ -190,8 +190,15 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: 100px 1fr;
         grid-gap: 20px;
-        text-align: center;
         padding: 2%;
+    }
+
+    .col-center {
+        text-align: center;
+    }
+
+    .col-left {
+        text-align: left;
     }
 
 
