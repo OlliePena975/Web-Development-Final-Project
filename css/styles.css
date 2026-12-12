@@ -314,7 +314,14 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 1em;
-        flex-direction: row;
+    }
+
+    .col-one {
+        grid-column: 1;
+    }
+
+    .col-two {
+        grid-column: 2;
     }
 
     .triple-column {
