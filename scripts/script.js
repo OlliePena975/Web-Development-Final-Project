@@ -30,5 +30,18 @@ function pic3() {
     figCap.textContent = "Curacao";
 }
 
-// onclick="pic1()"
 
+function armadillo() {
+    var text = document.getElementById("armadillo");
+    text.textContent = "Giant Armadillo";
+}
+
+function jaguar() {
+    var text = document.getElementById("jaguar");
+    text.textContent = "Giant Armadillo";
+}
+
+function ants() {
+    var text = document.getElementById("ants");
+    text.textContent = "Leafcutter ants";
+}

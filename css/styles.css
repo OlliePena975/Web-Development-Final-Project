@@ -120,6 +120,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         overflow: auto;
     }
 
+    main a {
+        text-decoration: none;
+    }
+
     main h1 {
         padding: 1em;
         font-size: 2.25em;
