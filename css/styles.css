@@ -187,9 +187,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .container2 {
         display: grid;
-        grid-template-columns: repeat(auto-fit, 300px 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
         grid-gap: 20px;
         padding: 2%;
+        background-color: #f28b0c;
     }
 
     .col-center {
@@ -304,6 +305,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .container2 {
         grid-template-columns: 300px 1fr;
+        background-color: #34a04f;
     }
 
     /* Style rules for body and img */
@@ -327,6 +329,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .container2 {
         grid-template-columns: 300px 1fr;
+        background-color: aqua;
     }
 
     /* Style rules for main */
