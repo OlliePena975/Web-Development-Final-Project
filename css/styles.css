@@ -188,7 +188,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .container2 {
         display: grid;
-        grid-template-columns: repeat(300px 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(300px 1fr));
         grid-gap: 20px;
         padding: 2%;
     }
