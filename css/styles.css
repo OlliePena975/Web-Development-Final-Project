@@ -200,9 +200,9 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-align: left;
     }
 
-    .accent-box {
-        background-color: #fe7f2d;
+    .button-notbutton {
         text-align: center;
+        border-radius: 1em;
     }
 
     .button {
