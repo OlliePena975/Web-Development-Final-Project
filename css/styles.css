@@ -177,6 +177,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
         gap: 20px;
         text-align: center;
+        padding: 5px;
     }
 
 
