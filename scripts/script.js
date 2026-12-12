@@ -33,21 +33,35 @@ function pic3() {
 
 function armadillo() {
     var text = document.getElementById("armadillo");
-
-    if (text.textContent === "Giant Armadillo") {
-    text.textContent = "";
-    } 
-    else {
-    text.textContent = "Giant Armadillo";
-    }
+    text.textContent = "The Giant Armadillo is the largest armadillo species. It's walks on it's giant front claw, which is the largest of any living mammal. Unlike other armadillos, it cannot roll into a ball, and instead relies on it's claws and deep burrows to stay safe";
 }
 
 function jaguar() {
     var text = document.getElementById("jaguar");
-    text.textContent = "Giant Armadillo";
+    text.textContent = "Jaguar";
 }
 
 function ants() {
     var text = document.getElementById("ants");
     text.textContent = "Leafcutter ants";
+}
+
+function cocoa() {
+    var text = document.getElementById("cocoa");
+    text.textContent = "Cocoa Tree";
+}
+
+function toucan() {
+    var text = document.getElementById("toucan");
+    text.textContent = "Toucan";
+}
+
+function passion() {
+    var text = document.getElementById("passion");
+    text.textContent = "Passion flower";
+}
+
+function frog() {
+    var text = document.getElementById("frog");
+    text.textContent = "Blue Poison Dart Frog";
 }
