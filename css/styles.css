@@ -308,12 +308,14 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 1em;
+        padding: 2em;
     }
 
     .double-column-flip {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 1em;
+        padding: 2em;
     }
 
     .col-one {
