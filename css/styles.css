@@ -137,6 +137,12 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-align: center;
     }
 
+    main h4 {
+        padding-top: 2%;
+        font-size: 2em;
+        text-align: center;
+    }
+
     main p {
         font-size: 1.25em;
         text-align: center;
@@ -168,7 +174,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .grid-container {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
         gap: 20px;
         text-align: center;
     }
