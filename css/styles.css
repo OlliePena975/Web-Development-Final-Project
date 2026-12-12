@@ -185,10 +185,9 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         padding: 2%;
     }
 
-
     .container2 {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px 1fr));
+        grid-template-columns: repeat(auto-fit, 300px 1fr);
         grid-gap: 20px;
         padding: 2%;
     }
@@ -303,6 +302,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     
     .team-grid { grid-template-columns: repeat(3, 1fr); }
 
+    .container2-tablet {
+        grid-template-columns: 300px 1fr;
+    }
+
     /* Style rules for body and img */
 
     body {
@@ -321,6 +324,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Desktop styles */
 @media screen and (min-width: 992px) {
+
+    .container2-desktop {
+        grid-template-columns: 300px 1fr;
+    }
 
     /* Style rules for main */
 
