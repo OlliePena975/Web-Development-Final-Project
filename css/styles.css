@@ -154,6 +154,11 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-align: center;
     }
 
+    .double-column-flip {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
     .triple-column {
         flex-direction: column;
         padding: 3em 2em;
@@ -176,7 +181,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         color: white;
         text-decoration: none;
         border-radius: .5em;
-
     }
 
     .button:hover {
@@ -281,8 +285,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         padding: 2em 1em 1em;
     }
 
-    /* Style rules for header and nav*/
-    
 
     /* Other */
 
@@ -291,9 +293,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Desktop styles */
 @media screen and (min-width: 992px) {
-
-    /* Style rules for header and nav*/
-
 
     /* Style rules for main */
 
@@ -311,30 +310,17 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         gap: 1em;
     }
 
-    .double-left-col {
-        grid-column: 1;
-    }
-
-    .double-right-col {
-        grid-column: 2;
+    .double-column-flip {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1em;
+        flex-direction: row;
     }
 
     .triple-column {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 1.5em;
-    }
-
-    .triple-1st-col {
-        grid-column: 1;
-    }
-
-    .triple-2nd-col {
-        grid-column: 2;
-    }
-
-    .triple-3rd-col {
-        grid-column: 3;
     }
 
     /* Style rules for footer */
