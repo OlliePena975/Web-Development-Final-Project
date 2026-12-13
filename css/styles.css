@@ -225,13 +225,16 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     table {
-        background-color: #34a04f;
         border-collapse: collapse;
         border: 1em solid #000;
-        color: white;
         vertical-align: center;
         width: 100%;
         table-layout: fixed;
+    }
+
+    th {
+        background-color: #34a04f;
+        color: white;
     }
 
     #profile {
