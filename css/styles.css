@@ -224,15 +224,13 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         color: #fe7f2d;
     }
 
-    .table {
+    main table {
         background-color: #34a04f;
         border-collapse: collapse;
         border: 1em solid #000;
         color: white;
-        margin: auto;
-        padding: 1em;
         vertical-align: center;
-        width: 95%;
+        width: 100%;
         table-layout: fixed;
     }
 
