@@ -230,16 +230,17 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         vertical-align: center;
         width: 100%;
         table-layout: fixed;
+        margin: 0 auto;
     }
 
-    thead th {
-        background-color: #34a04f;
-        color: white;
-    }
-
-    td, th {
-        border-collapse: collapse;
+    th, td {
+        padding: 2%;
         border: 1px solid #000;
+    }
+
+    th {
+        background-color: #000;
+        color: #fff;
     }
 
     #profile {
