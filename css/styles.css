@@ -226,15 +226,20 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     table {
         border-collapse: collapse;
-        border: 1em solid #000;
+        border: 1px solid #000;
         vertical-align: center;
         width: 100%;
         table-layout: fixed;
     }
 
-    th {
+    thead th {
         background-color: #34a04f;
         color: white;
+    }
+
+    td, th {
+        border-collapse: collapse;
+        border: 1px solid #000;
     }
 
     #profile {
