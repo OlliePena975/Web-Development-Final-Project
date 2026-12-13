@@ -409,12 +409,35 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         grid-template-columns: 300px 1fr;
     }
 
-     
     .image-gallery {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
     }
+
+ @media print {
+    nav, footer, iframe, .button { display: none; }
+}
+    /* Style rules for body and img */
+
+    body {
+        font-size: 18px;
+    }
+
+    main h1 {
+        padding: 2em 1em 1em;
+    }
+
+    .image-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    /* Other */
+
+
+}   
 
 
 /* Desktop styles */
@@ -485,25 +508,5 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     /* Other */
-
-}
-
-/* Style rules for print */
-@media print {
-    nav, footer, iframe, .button { display: none; }
-}
-    /* Style rules for body and img */
-
-    body {
-        font-size: 18px;
-    }
-
-    main h1 {
-        padding: 2em 1em 1em;
-    }
-
-
-    /* Other */
-
 
 }
