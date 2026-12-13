@@ -207,7 +207,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         color: white;
         padding: .25em;
         text-decoration: none;
-        display: block;
     }
 
     .button {
