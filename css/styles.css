@@ -224,6 +224,18 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         color: #fe7f2d;
     }
 
+    table, th {
+        background-color: #34a04f;
+        border-collapse: collapse;
+        border: 1em solid #000;
+        color: white;
+        margin: 1em;
+        padding: 1em;
+        vertical-align: center;
+        width: 95%;
+
+    }
+
     /* Style rules for footer */
 
     footer {
