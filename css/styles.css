@@ -297,11 +297,9 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     .image-gallery {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 10px;
+        flex-direction: column;
         margin: 0;
-        padding: 2em;
+        padding: 4em 2em 1em;
     }
 
     .image-gallery img {
@@ -314,6 +312,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         grid-column: 1 / -1;
         text-align: center;
         margin-top: 1em;
+    }
+
+    .image-gallery p {
+        text-align: center;
     }
 
 
@@ -397,7 +399,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 
 
-
 /* Tablet styles */
 
 @media screen and (min-width: 768px) and (max-width: 991px) {
@@ -407,24 +408,14 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .container2 {
         grid-template-columns: 300px 1fr;
     }
-@media print {
-    nav, footer, iframe, .button { display: none; }
-}
-    /* Style rules for body and img */
 
-    body {
-        font-size: 18px;
+     
+    .image-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
     }
 
-    main h1 {
-        padding: 2em 1em 1em;
-    }
-
-
-    /* Other */
-
-
-}
 
 /* Desktop styles */
 @media screen and (min-width: 992px) {
@@ -471,6 +462,12 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         gap: 1.5em;
     }
 
+    .image-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
     /* Style rules for footer */
 
     .footer-grid {
@@ -491,4 +488,22 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 }
 
+/* Style rules for print */
+@media print {
+    nav, footer, iframe, .button { display: none; }
+}
+    /* Style rules for body and img */
 
+    body {
+        font-size: 18px;
+    }
+
+    main h1 {
+        padding: 2em 1em 1em;
+    }
+
+
+    /* Other */
+
+
+}
