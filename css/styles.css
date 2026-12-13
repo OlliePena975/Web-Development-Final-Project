@@ -239,9 +239,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     th {
-        background-color: #000;
+        background-color: #34a04f;
         color: #fff;
     }
+
 
     #profile {
         width: 200px;
