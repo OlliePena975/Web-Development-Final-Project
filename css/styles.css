@@ -7,7 +7,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Style rules for mobile viewport */
 
-    /*Style rules for headshot images */
+/*Style rules for headshot images */
     .team-grid {
         display: grid;
         gap: 1em;
@@ -42,6 +42,33 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         font-size: 0.85em;
         font-weight: 600;
     }
+    /* Style Rules for contact form */
+    :root { --accent-color: #fe7f2d; }
+
+    .contact-form {
+        max-width: 32em;
+        margin: 0 auto;
+        padding: 1em;
+        background: #fff;
+        color: #000;
+        border-radius: 0.5em;
+        text-align: left;
+    }
+
+    .contact-form fieldset {
+        display: grid;
+        gap: 0.5em;
+        margin-bottom: 1em;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea,
+    .contact-form .button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
 
     /* Style Rules for header and nav */
     .custom-nav {
@@ -338,7 +365,9 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .container2 {
         grid-template-columns: 300px 1fr;
     }
-
+@media print {
+    nav, footer, iframe, .button { display: none; }
+}
     /* Style rules for body and img */
 
     body {
