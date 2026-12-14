@@ -445,10 +445,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .blue-background {
         width: 100%;
     }
-
- @media print {
-    nav, footer, iframe, .button { display: none; }
-}
     /* Style rules for body and img */
 
     body {
@@ -540,4 +536,24 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     /* Other */
 
+}
+
+/* Style Rules for print */
+@media print {
+    nav, footer, iframe, .button { 
+        display: none; 
+    }
+
+    body {
+        background-color: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+    }
+
+    
 }
