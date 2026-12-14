@@ -15,8 +15,75 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 /* Style rules for mobile viewport */
 
     /* Style Rules for header and nav */
-    .custom-nav {
+    header {
         background-color: #34a04f;
+        display: inline-block;
+        position: sticky;
+        position: -webkit-sticky;
+
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        padding: 1rem 1.5rem;
+    }
+
+    .nav-brand {
+        font-family: "Lilita One", sans-serif;
+        font-size: 1.5em;
+        color: black;
+        align-items: left;
+    }
+    
+    .nav-brand img {
+        width: 10%;
+        height: 10%;
+    }
+
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 64px; /* Matches navbar height */
+        flex-direction: column;
+        background-color: #1e293b;
+        width: 100%;
+        text-align: center;
+        padding: 2rem 0;
+        gap: 1.5rem;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-item {
+        font-family: "Anton", sans-serif;
+        white-space: nowrap;
+    }
+
+    .nav-link {
+        color: #f9fafc;
+        text-decoration: none;
+    }
+    
+    .nav-link:hover {
+        color: #fb7e2e;
+    }
+    
+    .on-page-indicator {
+        text-decoration: underline;
+    }
+
+    .hamburger {
+        display: block;
+    }
+    
+    
+    
+    /* .custom-nav {
+        background-color: #34a04f;
+
     }
     
     .custom-nav .navbar-brand {
@@ -46,7 +113,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .navbar .on-page-indicator {
         text-decoration: underline;
-    }
+    } */
 
     /* Style rules for video media */
 
@@ -460,9 +527,23 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 /* Desktop styles */
 @media screen and (min-width: 992px) {
 
-    .container2 {
-        grid-template-columns: 300px 1fr;
+    /* Style rule for header/navbar */
+    .hamburger {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0.25rem;
     }
+
+    .bar {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        background-color: #ffffff;;
+    }
+    
 
     /* Style rules for main */
 
@@ -472,6 +553,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     main h1 {
         padding: 2em 1em 1em;
+    }
+
+    .container2 {
+        grid-template-columns: 300px 1fr;
     }
 
     .double-column {

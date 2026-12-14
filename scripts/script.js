@@ -1,34 +1,33 @@
-// Function for global variables
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("nav-menu");
+const navLinks = document.querySelectorAll(".nav-link");
 
-function global() {
-    var figElement = document.getElementById("placeholder");  
-    var imgSource = document.getElementById("image");  
-    var figCap = document.querySelector("figcaption");
+function toggleMenu() {
+  const isOpen = hamburger.classList.toggle("active");
+  navMenu.classList.toggle("active");
+  hamburger.setAttribute("aria-expanded", isOpen);
 }
 
-//Function to display the first picture
-function pic1() {
-    imgSource.src = "images/trunk-bay.jpg";
-    imgSource.alt = "Elevated view of Trunk Bay beach on St. John";
-    figElement.style.display = "block";
-    figCap.textContent = "Trunk Bay in St. John";
+function closeMenu() {
+  hamburger.classList.remove("active");
+  navMenu.classList.remove("active");
+  hamburger.setAttribute("aria-expanded", "false");
 }
 
-// Function for the second picture
-function pic2() {
-    imgSource.src = "images/sanjuan.jpg";
-    imgSource.alt = "Elevated view of San Juan coast";
-    figElement.style.display = "block";
-    figCap.textContent = "Coast of San Juan";
-}
+hamburger.addEventListener("click", toggleMenu);
 
-// Function for the third picture
-function pic3() {
-    imgSource.src = "images/curacoa.jpg";
-    imgSource.alt = "The blue waters of Curacao";
-    figElement.style.display = "block";
-    figCap.textContent = "Curacao";
-}
+navLinks.forEach((link) => {
+  link.addEventListener("click", closeMenu);
+});
+
+document.addEventListener("click", (event) => {
+  const isClickInsideNav = navMenu.contains(event.target) || hamburger.contains(event.target);
+  if (!isClickInsideNav && navMenu.classList.contains("active")) {
+    closeMenu();
+  }
+});
+
+
 
 
 function armadillo() {
