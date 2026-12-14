@@ -298,7 +298,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .image-gallery {
         flex-direction: column;
-        margin: 0;
+        margin: auto;
         padding: 4em 2em 1em;
     }
 
@@ -413,6 +413,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
+        width: 100%;
     }
 
  @media print {
@@ -426,12 +427,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     main h1 {
         padding: 2em 1em 1em;
-    }
-
-    .image-gallery {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 10px;
     }
 
     /* Other */
@@ -489,6 +484,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
+        width: 100%;
     }
 
     /* Style rules for footer */
