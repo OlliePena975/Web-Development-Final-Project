@@ -433,6 +433,18 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
     }
+     .form-container {
+        flex-direction: column;
+    }
+
+    .side-image {
+        width: 80%;
+        height: 200px;
+    }
+
+    .blue-background {
+        width: 100%;
+    }
 
  @media print {
     nav, footer, iframe, .button { display: none; }
