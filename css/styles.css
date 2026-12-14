@@ -14,70 +14,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Style rules for mobile viewport */
 
-/*Style rules for headshot images */
-    .team-grid {
-        display: grid;
-        gap: 1em;
-        grid-template-columns: repeat(3, 1fr);
-        margin-top: 2em;
-    }
-
-    .team-card {
-        text-align: center;
-        padding: 1.5em 0.5em;
-        background: #fff;
-        border-radius: 0.5em;
-        border-top: 0.25em solid var(--accent-color);
-    }
-
-    .team-card img {
-        width: 100%;
-        max-width: 7em;
-        height: auto;
-        object-fit: cover;
-        border-radius: 50%;
-        margin-bottom: 0.75em;
-    }
-
-    .team-card h3 {
-        margin: 0 0 0.25em;
-        font-size: 1em;
-    }
-
-    .team-role {
-        margin: 0;
-        font-size: 0.85em;
-        font-weight: 600;
-    }
-
-    /* Style Rules for contact form */
-    :root { --accent-color: #fe7f2d; }
-
-    .contact-form {
-        max-width: 32em;
-        margin: 0 auto;
-        padding: 1em;
-        background: #fff;
-        color: #000;
-        border-radius: 0.5em;
-        text-align: left;
-    }
-
-    .contact-form fieldset {
-        display: grid;
-        gap: 0.5em;
-        margin-bottom: 1em;
-    }
-
-    .contact-form input,
-    .contact-form select,
-    .contact-form textarea,
-    .contact-form .button {
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-
     /* Style Rules for header and nav */
     .custom-nav {
         background-color: #34a04f;
@@ -130,7 +66,20 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         border: 0;
     }
     /* Style rules for main content */
+    main h1 {
+        padding: 1em;
+        font-size: 2.25em;
+        text-align: center;
+        font-family: "Anton", sans-serif;
+    }
 
+    main h2 {
+        padding-top: 2%;
+        font-size: 2em;
+        text-align: center;
+    }
+    
+    
     body {
         background-color: #F0F8FF;
     }
@@ -148,6 +97,23 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-decoration: none;
         font-family: "Smooch Sans", sans-serif;
     }
+    
+    main {
+        padding: 2em 0em 2em 0em;
+        font-family: Geneva, Arial, sans-serif;
+        overflow: auto;
+    }
+
+    main a {
+        text-decoration: none;
+    }
+
+    main p {
+        font-size: 1.25em;
+        text-align: center;
+        margin: 1em 2em;
+    }
+
     .form-container {
         display: flex;
         flex-direction: row;
@@ -162,47 +128,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         width: 20%;
         height: 1100px;
         object-fit: cover;   
-    }
-    
-    main {
-        padding: 2em 0em 2em 0em;
-        font-family: Geneva, Arial, sans-serif;
-        overflow: auto;
-    }
-
-    main a {
-        text-decoration: none;
-    }
-
-    main h1 {
-        padding: 1em;
-        font-size: 2.25em;
-        text-align: center;
-        font-family: "Anton", sans-serif;
-    }
-
-    main h2 {
-        padding-top: 2%;
-        font-size: 2em;
-        text-align: center;
-    }
-
-    main h3 {
-        padding-top: 2%;
-        font-size: 2em;
-        text-align: center;
-    }
-
-    main h4 {
-        padding-top: 2%;
-        font-size: 2em;
-        text-align: center;
-    }
-
-    main p {
-        font-size: 1.25em;
-        text-align: center;
-        margin: 1em 2em;
     }
 
     .blue-background {
@@ -307,7 +232,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     #profile {
         width: 200px;
     }
-    .banner { margin: 0; }
+
+    .banner { 
+        margin: 0; 
+    }
 
     .banner img {
         width: 100%;
@@ -337,6 +265,68 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-align: center;
     }
 
+    /*Style rules for headshot images */
+    .team-grid {
+        display: grid;
+        gap: 1em;
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 2em;
+    }
+
+    .team-card {
+        text-align: center;
+        padding: 1.5em 0.5em;
+        background: #fff;
+        border-radius: 0.5em;
+        border-top: 0.25em solid var(--accent-color);
+    }
+
+    .team-card img {
+        width: 100%;
+        max-width: 7em;
+        height: auto;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-bottom: 0.75em;
+    }
+
+    .team-card h3 {
+        margin: 0 0 0.25em;
+        font-size: 1em;
+    }
+
+    .team-role {
+        margin: 0;
+        font-size: 0.85em;
+        font-weight: 600;
+    }
+
+    /* Style Rules for contact form */
+    :root { --accent-color: #fe7f2d; }
+
+    .contact-form {
+        max-width: 32em;
+        margin: 0 auto;
+        padding: 1em;
+        background: #fff;
+        color: #000;
+        border-radius: 0.5em;
+        text-align: left;
+    }
+
+    .contact-form fieldset {
+        display: grid;
+        gap: 0.5em;
+        margin-bottom: 1em;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea,
+    .contact-form .button {
+        width: 100%;
+        box-sizing: border-box;
+    }
 
     /* Style rules for footer */
 
@@ -369,7 +359,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-decoration: none;
     }
 
-    footer .logo {
+    footer #logo {
         display: flex;
         font-family: "Lilita One", sans-serif;
         font-size: 1.5em;
@@ -377,17 +367,17 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         width: 50%;
     }
 
-    footer .logo img {
+    footer #logo img {
         height: 10%;
         width: 10%;
     }
 
-    footer .social {
+    footer #social {
         display: flex;
         text-decoration: none;
     }
 
-    footer .social a {
+    footer #social a {
         width: 10%;
         height: 10%;
         margin-bottom: 1em;

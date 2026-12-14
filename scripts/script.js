@@ -37,7 +37,7 @@ function armadillo() {
         text.textContent = "";
     } 
     else {
-        text.textContent = "The Giant Armadillo is the largest armadillo species. It's walks on it's giant front claw, which is the largest of any living mammal. Unlike other armadillos, it cannot roll into a ball, and instead relies on it's claws and deep burrows to stay safe";
+        text.textContent = "The Giant Armadillo are the largest armadillo species. They walks on their giant front claw, which is the largest of any living mammal. Unlike other armadillos, they cannot roll into a ball, and instead relies on their claws and deep burrows to stay safe. These creature are vulnerable to extinction from humans due to their slow reproduction and illegal hunting and trade.";
     }
 
 }
@@ -48,7 +48,7 @@ function jaguar() {
         text.textContent = "";
     } 
     else {
-        text.textContent = "Jaguar"
+        text.textContent = "Jaguars are the largest big cats in the Americas and the apex predators of the Amazon rainforest. They are recognized by their muscular build and golden coats patterned with dark inner spots. Jaguars are strong, eager swimmers that hunt along rivers and flooded forests for caimans, capybaras, turtles, and fish. Jaguars are considered an endangered species and have already lost half of their historic hunting due to habitat loss, illegall hunting, prey depletion and other factors."
     }
 }
 
@@ -58,7 +58,7 @@ function ants() {
         text.textContent = "";
     } 
     else {
-        text.textContent = "Leafcutter ants"
+        text.textContent = " leafcutter ants are some of the Amazon rainforest's most industrious farmers, slicing pieces of leaves up to 50 times their own body weight and marching them back to massive underground nests. They live in highly organized societies of millions with distinct worker castes. Leafcutter ants are essential for shaping plant growth across the forest floor. Deforestation, pesticides and climate change threaten local populations."
     }
 }
 
@@ -68,7 +68,7 @@ function cocoa() {
         text.textContent = "";
     } 
     else {
-        text.textContent = "Cocoa Tree"
+        text.textContent = "The cocoa tree is the evergreen source of the world's chocolate. Unlike most fruit trees, its football-shaped pods grow directly out of the trunk and thick lower branches. Planting cacao on degraded cattle pastures restores soil nutrients, stores carbon, and generates higher income per acre than cattle ranching without requiring new forest clearing. Mass farming of this plant has displaced other biodiversity in the amazon forest, while also causing certain cocoa tree species to go extinct."
     }
 }
 
@@ -78,7 +78,7 @@ function toucan() {
         text.textContent = "";
     } 
     else {
-        text.textContent = "Toucan"
+        text.textContent = "Toucans are iconic canopy birds of the Amazon rainforest, instantly recognizable by their oversized, brightly colored bills. A toucan's bill is built from a lightweight honeycomb of keratin that reaches distant fruit branches and regulates body heat by flushing blood to the surface to release warmth. Toucans face dangers from hunting and exotic pet trade, in which they face many problems in captivity. They are important for seed dispersal and keeping local populations of insects, reptiles and small prey in check."
     }
 }
 
@@ -88,7 +88,7 @@ function passion() {
         text.textContent = "";
     } 
     else {
-        text.textContent = "Passion Flower"
+        text.textContent = "Passion flowers are fast-growing climbing vines native to the Amazon rainforest, celebrated for their intricate, radial blooms featuring filaments and vivid reds, purples, and whites. Many passion vines produce sweet nectar outside their flowers to attract aggressive ants and wasps. These insects patrol the vine and attack hungry caterpillars which threaten the passion flower. These flowers are important to local populations for herbal and medicicanal effects, and are the source of the passion fruit."
     }
 }
 

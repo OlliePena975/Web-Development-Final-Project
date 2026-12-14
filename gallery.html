@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title> Amazon Conservation </title>
+    <title> Gallery | Amazon Conservation </title>
     <meta charset ="utf-8">
     <link rel="stylesheet" href="css/styles.css">
     <script src="scripts/script.js" defer></script>
@@ -11,8 +11,8 @@
     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+    <meta name="description" content="Explore the Amazon Conservation gallery featuring photos of giant armadillos, jaguars, leafcutter ants, cocoa trees, toucans, passion flowers, and blue poison dart frogs.">
+    <meta name="keywords" content="Amazon Conservation, Amazon Conservation Project, Amazon Rainforest, rainforest conservation, biodiversity, deforestation, land management, conservation areas, non-profit, donate, volunteer, animals, species">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +49,7 @@
                             <a href="our_work.html" class=" nav-link px-3">Our Work</a>
                         </li>
                         <li class="nav-item">
-                            <a href="gallery.html" class="nav-link px-3">Gallery</a>
+                            <a href="gallery.html" class="nav-link px-3 on-page-indicator">Gallery</a>
                         </li>
                         <li class="nav-item">
                             <a href="contact_us.html" class="nav-link px-3">Contact Us</a>
@@ -72,103 +72,103 @@
                     <figcaption>A giant armadillo</figcaption>
                 </figure>
                 
-                <div class="col-two">
+                <article class="col-two">
                     <h2>Giant Armadillo</h2>
                     <p class="button" onclick="armadillo()" style="margin: 0;">Learn More</p>
                     <p id="armadillo" class="blue-background"></p>
-                </div>
+                </article>
             </section>
 
-            <div class="double-column-flip" id="Jaguar">
+            <section class="double-column-flip" id="Jaguar">
                 
-                <div class="col-one">
+                <article class="col-one">
                     <h2>Jaguar</h2>
                     <p class="button" onclick="jaguar()" style="margin: 0;">Learn More</p>
                     <p id="jaguar" class="blue-background"></p>
-                </div>
+                </article>
 
                 <figure class="col-two">
                     <img src="images/gallery_images/jaguar.jpg" alt="Image of jaguar sleeping on a branch in a tree">
                     <figcaption>Jaguar lounging on a tree</figcaption>
                 </figure>
-            </div>
+            </section>
 
-            <div class="double-column" id="Leafcutter ants">
+            <section class="double-column" id="Leafcutter ants">
                 <figure class="col-one">
                     <img src="images/gallery_images/leafcutter_ants.jpg" alt="Image of multiple leafcutter ants carrying giant leaves on a branch">
                     <figcaption>Leafcutter ants transporting leaves</figcaption>
                 </figure>
 
-                <div class="col-two">
+                <article class="col-two">
                     <h2>Leafcutter Ants</h2>
                     <p class="button" onclick="ants()" style="margin: 0;">Learn More</p>
                     <p id="ants" class="blue-background"></p>
-                </div>
-            </div>
+                </article>
+            </section>
 
-            <div class="double-column-flip" id="Cocao tree">
-                <div class="col-one">
+            <section class="double-column-flip" id="Cocao tree">
+                <article class="col-one">
                     <h2>Cocoa Tree</h2>
                     <p class="button" onclick="cocoa()" style="margin: 0;">Learn More</p>
                     <p id="cocoa" class="blue-background"></p>
-                </div>
+                </article>
                 
                 <figure class="col-two">
                     <img src="images/gallery_images/cocoa_tree.jpg" alt="Image of cocoa fruit on a cocoa tree">
                     <figcaption>Cocoa tree</figcaption>
                 </figure>
-            </div>
+            </section>
 
-            <div class="double-column" id="Toucan bird">
+            <section class="double-column" id="Toucan bird">
 
                 <figure class="col-one">
                     <img src="images/gallery_images/toucan.jpg" alt="Image of toucan sitting on a branch">
                     <figcaption>Toucan</figcaption>
                 </figure>
                 
-                <div class="col-two">
+                <article class="col-two">
                     <h2>Toucan</h2>
                     <p class="button" onclick="toucan()" style="margin: 0;">Learn More</p>
                     <p id="toucan" class="blue-background"></p>
                 </div>
 
-            </div>
+            </section>
 
-            <div class="double-column-flip" id="Passion Flower">
-                <div class="col-one">
+            <section class="double-column-flip" id="Passion Flower">
+                <article class="col-one">
                     <h2>Passion Flower</h2>
                     <p class="button" onclick="passion()" style="margin: 0;">Learn More</p>
                     <p id="passion" class="blue-background"></p>
-                </div>
+                </article>
                 
                 <figure class="col-two">
                     <img src="images/gallery_images/passion_flower.jpg" alt="Image of many, multicolored passion flowers">
                     <figcaption>Passion Flower</figcaption>
                 </figure>
-            </div>
+            </section>
 
-            <div class="double-column" id="Toucan bird">
+            <section class="double-column" id="Toucan bird">
                 <figure class="col-one">
                     <img src="images/gallery_images/blue_poison_dark_frog.jpg" alt="Zoomed in image of a blue poison Dart frog">
                     <figcaption>Blue poison dart frog</figcaption>
                 </figure>
 
-                <div class="col-two">
+                <article class="col-two">
                     <h2>Blue Poison Dart Frog</h2>
                     <p class="button" onclick="frog()" style="margin: 0;">Learn More</p>
                     <p id="frog" class="blue-background"></p>
-                </div>
-            </div>
+                </article>
+            </section>
             
         </main>
 
         <footer>
-            <section class="logo">
+            <section id="logo">
                 <img src="images/amazon_logo.png" alt="Website logo">
                 <p>Amazon Conservation</p>
             </section>
 
-            <section class="social">
+            <address id="social">
                 <a href="https://www.instagram.com/" target="_blank">
                     <img src="images/instagram_logo.png" alt="Instagram Logo" class="logo">
                 </a>
@@ -184,7 +184,7 @@
                 <a href="https://www.tiktok.com/explore" target="_blank">
                     <img src="images/tiktok_logo.png" alt="Tiktok logo" class="logo">
                 </a>
-            </section>
+            </address>
 
             <section class="footer-grid">
                 <address class="footer-left-column">
@@ -217,10 +217,6 @@
                 <small class="footer-right-column">Copyright @2026 Amazon Conservation. All rights reserved</small>
             </section>
         </footer>
-
-
-
-
 
 </body>
 
