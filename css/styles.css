@@ -160,7 +160,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .side-image {
         width: 20%;
-        height: 500px;
+        height: 1100px;
         object-fit: cover;   
     }
     
