@@ -200,6 +200,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         padding: 1em;
     }
 
+    .box {
+        border: 2px solid black;
+        padding: 10px;
+    }
 
     .double-column {
         flex-direction: column;
@@ -298,7 +302,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .image-gallery {
         flex-direction: column;
-        margin: auto;
+        margin: 0;
         padding: 4em 2em 1em;
     }
 
@@ -413,7 +417,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
-        width: 100%;
     }
 
  @media print {
@@ -427,6 +430,12 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     main h1 {
         padding: 2em 1em 1em;
+    }
+
+    .image-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
     }
 
     /* Other */
@@ -484,7 +493,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
-        width: 100%;
     }
 
     /* Style rules for footer */
