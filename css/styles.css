@@ -14,26 +14,22 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Style rules for mobile viewport */
 
-    /* Style Rules for header and nav */
-    header {
-        background-color: #34a04f;
-        display: inline-block;
-        position: sticky;
-        position: -webkit-sticky;
-
-    }
+    /* Style Rules for navbar */
 
     .navbar {
+        background-color: #34a04f;
+        position: sticky;
         display: flex;
         justify-content: space-between;
-        padding: 1rem 1.5rem;
+        align-items: center;
+        padding: 1em 1.5em;
     }
 
     .nav-brand {
         font-family: "Lilita One", sans-serif;
         font-size: 1.5em;
         color: black;
-        align-items: left;
+        text-decoration: none;
     }
     
     .nav-brand img {
@@ -41,28 +37,47 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         height: 10%;
     }
 
-    .nav-menu {
-        position: fixed;
-        left: -100%;
-        top: 64px; /* Matches navbar height */
+    .hamburger {
+        display: flex;
         flex-direction: column;
-        background-color: #1e293b;
+        justify-content: space-between;
+        width: 28px;
+        height: 20px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .hamburger .bar {
+        height: 3px;
         width: 100%;
-        text-align: center;
-        padding: 2rem 0;
-        gap: 1.5rem;
+        background-color: #ffffff;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        width: 100%;
+        background-color: #34a04f;
+        max-height: 0;
+        overflow: hidden;
     }
 
     .nav-menu.active {
-        left: 0;
+        max-height: 300px;
+        border-top: 1px solid #334155;
     }
 
     .nav-item {
-        font-family: "Anton", sans-serif;
-        white-space: nowrap;
+        display: flex;
+        flex-direction: column;
+        list-style-type: none;
     }
 
     .nav-link {
+        font-family: "Anton", sans-serif;
         color: #f9fafc;
         text-decoration: none;
     }
@@ -73,10 +88,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     
     .on-page-indicator {
         text-decoration: underline;
-    }
-
-    .hamburger {
-        display: block;
     }
     
     
@@ -528,20 +539,27 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 @media screen and (min-width: 992px) {
 
     /* Style rule for header/navbar */
-    .hamburger {
-        display: none;
-        background: none;
-        border: none;
-        cursor: pointer;
-        padding: 0.25rem;
+    
+    .navbar {
+        padding: 1em 2em;
     }
 
-    .bar {
-        display: block;
-        width: 25px;
-        height: 3px;
-        margin: 5px auto;
-        background-color: #ffffff;;
+    .hamburger {
+        display: none;
+    }
+
+    .nav-menu {
+        position: static;
+        width: auto;
+        max-height: none;
+        overflow: visible;
+        border-top: none;
+    }
+
+    .nav-menu ul {
+        flex-direction: row;
+        padding: 0;
+        gap: 2rem;
     }
     
 

@@ -2,29 +2,30 @@ const hamburger = document.getElementById("hamburger");
 const navMenu = document.getElementById("nav-menu");
 const navLinks = document.querySelectorAll(".nav-link");
 
-function toggleMenu() {
-  const isOpen = hamburger.classList.toggle("active");
-  navMenu.classList.toggle("active");
-  hamburger.setAttribute("aria-expanded", isOpen);
-}
-
-function closeMenu() {
-  hamburger.classList.remove("active");
-  navMenu.classList.remove("active");
-  hamburger.setAttribute("aria-expanded", "false");
-}
-
-hamburger.addEventListener("click", toggleMenu);
-
-navLinks.forEach((link) => {
-  link.addEventListener("click", closeMenu);
+hamburger.addEventListener('click', () => {
+    const isActive = hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+    
+    // Update aria-expanded for accessibility
+    hamburger.setAttribute('aria-expanded', isActive);
 });
 
-document.addEventListener("click", (event) => {
-  const isClickInsideNav = navMenu.contains(event.target) || hamburger.contains(event.target);
-  if (!isClickInsideNav && navMenu.classList.contains("active")) {
-    closeMenu();
-  }
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+    });
+});
+
+document.addEventListener('click', (event) => {
+    const isClickInside = hamburger.contains(event.target) || navMenu.contains(event.target);
+    
+    if (!isClickInside && navMenu.classList.contains('active')) {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+    }
 });
 
 
