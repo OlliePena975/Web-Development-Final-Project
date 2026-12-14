@@ -148,6 +148,18 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-decoration: none;
         font-family: "Smooch Sans", sans-serif;
     }
+    .form-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .side-image {
+        width: 20%;
+        height: 400px;
+        object-fit: cover;   
+    }
     
     main {
         padding: 2em 0em 2em 0em;
