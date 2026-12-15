@@ -293,7 +293,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     #fillourwork {
-        object-fit: contain;
         width: 100%;
     }
 
