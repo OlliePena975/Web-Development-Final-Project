@@ -166,7 +166,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .form-container {
         display: flex;
-        flex-direction: column;
+        flex-direction: row;
         padding: 1em;
         gap: 1em;
     }
