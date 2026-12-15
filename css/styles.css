@@ -311,9 +311,11 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         margin-top: 1em;
     }
 
-    .image-gallery p {
-        text-align: center;
+    .gallery-limiter {
+        max-width: 80%;
+        font-size: 1em;
     }
+
 
     /*Style rules for headshot images */
     .team-grid {
