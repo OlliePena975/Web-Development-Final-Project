@@ -246,6 +246,16 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         width: 200px;
     }
 
+    .accentbox2 {
+        display: inline-block;
+        padding: .25em;
+        background-color: #fe7f2d;
+        color: white;
+        text-decoration: none;
+        border-radius: .5em;
+        font-family: "Anton", sans-serif;
+    }
+
     .button {
         display: inline-block;
         padding: .25em;
