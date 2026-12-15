@@ -30,6 +30,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         font-size: 1.5em;
         color: black;
         text-decoration: none;
+        display: flex;
+        gap: 0;
+        width: 30%;
+        white-space: nowrap;
     }
     
     .nav-brand img {
