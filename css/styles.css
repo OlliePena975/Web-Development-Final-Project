@@ -507,8 +507,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     .side-image {
-        width: 80%;
-        height: 200px;
+        width: 100%;
+        height: 8em;
+        object-fit: cover;
+        margin:0;
     }
 
     .blue-background {
@@ -581,7 +583,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         color: white;
         background-color: transparent;
     }
-
+    
     /* Style rules for main */
 
     body {
@@ -628,6 +630,12 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
+    }
+    .side-image {
+        width: 100%;
+        height: 8em;
+        object-fit: cover;
+        margin:0;
     }
 
     /* Style rules for footer */
