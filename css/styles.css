@@ -67,7 +67,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         background-color: #34a04f;
         max-height: 0;
         overflow: hidden;
-        transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        left: 0;
     }
 
     .nav-menu.active {
@@ -79,6 +79,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: flex;
         flex-direction: column;
         list-style-type: none;
+        padding: .5em;
     }
 
     .nav-link {
@@ -86,46 +87,15 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         color: #f9fafc;
         text-decoration: none;
     }
+
+    .nav-link:hover {
+        color: #fb7e2e;
+    }
     
     .on-page-indicator {
         text-decoration: underline;
     }
-    
-    
-    
-    /* .custom-nav {
-        background-color: #34a04f;
 
-    }
-    
-    .custom-nav .navbar-brand {
-        padding-left: 1em;
-        font-family: "Lilita One", sans-serif;
-        font-size: 1.5em;
-        color: black;
-    }
-
-    .custom-nav img {
-        width: 10%;
-        height: 10%;
-    }
-    
-    .custom-nav .nav-item {
-        font-family: "Anton", sans-serif;
-        white-space: nowrap;
-    }
-
-    .custom-nav .nav-link {
-        color: #f9fafc;
-    }
-
-    .custom-nav .nav-link:hover {
-        color: #fb7e2e;
-    }
-
-    .navbar .on-page-indicator {
-        text-decoration: underline;
-    } */
 
     /* Style rules for video media */
 
@@ -567,12 +537,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .nav-link {
         font-size: .8em;
     }
-
-    .nav-link:hover {
-        color: #fb7e2e;
-    }
-
-
     
 
     /* Style rules for main */
