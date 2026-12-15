@@ -543,6 +543,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .on-page-indicator {
         text-decoration: underline;
+        color: white;
+        background-color: transparent;
     }
 
     /* Style rules for main */
