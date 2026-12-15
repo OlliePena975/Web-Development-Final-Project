@@ -37,7 +37,7 @@ function armadillo() {
         text.textContent = "";
     } 
     else {
-        text.textContent = "The Giant Armadillo are the largest armadillo species. They walks on their giant front claw, which is the largest of any living mammal. Unlike other armadillos, they cannot roll into a ball, and instead relies on their claws and deep burrows to stay safe. These creature are vulnerable to extinction from humans due to their slow reproduction and illegal hunting and trade.";
+        text.textContent = "The Giant Armadillo are the largest armadillo species. They walks on their giant front claw, which is the largest of any living mammal. Unlike other armadillos, they cannot roll into a ball, and instead relies on their claws and deep burrows to stay safe. These creature are vulnerable to extinction from humans due to their slow reproduction and illegal hunting and trade. They are vital to The Amazon's ecosystem as their burrows provide shelter to dozens of other species.";
     }
 
 }
@@ -98,6 +98,6 @@ function frog() {
         text.textContent = "";
     } 
     else {
-        text.textContent = "Blue Poison Dart Frog"
+        text.textContent = "The blue poison dart frog gets its name from its electric-blue skin and the fact that indigenous tribes historically used its toxic secretions to coat blowgun darts. Each frog has a unique pattern of black spots that acts like a human fingerprint. Interestingly, they are not born poisonous; they synthesize their toxins from a wild diet of ants, mites, and beetles, meaning frogs raised in captivity are completely harmless. Today, this frog is endangered by deforestation and the illegal pet trade, yet protecting it is vital because it controls insect populations and serves as an indicator of overall rainforest health."
     }
 }
