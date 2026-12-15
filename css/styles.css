@@ -26,7 +26,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     .nav-brand {
-        font-family: "Lilita One", sans-serif;
+        font-family: "Lilita One", sans-serif, roboto, serif;
         font-size: 1.5em;
         color: black;
         text-decoration: none;
@@ -83,7 +83,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     .nav-link {
-        font-family: "Anton", sans-serif;
+        font-family: "Anton", sans-serif, roboto, serif;
         color: #f9fafc;
         text-decoration: none;
     }
@@ -120,7 +120,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         padding: 1em;
         font-size: 2.25em;
         text-align: center;
-        font-family: "Anton", sans-serif;
+        font-family: "Anton", sans-serif, roboto, serif;
     }
 
     main h2 {
@@ -145,7 +145,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         text-align: center;
         color: #f28b0c;
         text-decoration: none;
-        font-family: "Smooch Sans", sans-serif;
+        font-family: "Smooch Sans", sans-serif roboto, serif;
     }
     
     main {
@@ -386,7 +386,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     footer {
         background-color: #11457a;
         color: #f9fafc;
-        font-family: "Smooch Sans", sans-serif;
+        font-family: "Smooch Sans", sans-serif, roboto, serif;
         padding: 1em 1em .5em 1em;
     }
 
@@ -414,7 +414,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     footer #logo {
         display: flex;
-        font-family: "Lilita One", "Arial Black", sans-serif;
+        font-family: "Lilita One", "Arial Black", sans-serif, roboto;
         font-size: 1.5em;
         color: #fe7f2d;
         align-items: center;
@@ -462,7 +462,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     footer .quick-links li {
-        font-family: "Anton", sans-serif;
+        font-family: "Anton", sans-serif, roboto, serif;
     }
 
     footer .quick-links li a {
@@ -660,7 +660,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Style Rules for print */
 @media print {
-    nav, footer, iframe, .button { 
+    navbar, footer, iframe, .button { 
         display: none; 
     }
 
