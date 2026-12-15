@@ -41,8 +41,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        width: 28px;
-        height: 20px;
+        width: 2.5em;
+        height: 1.5em;
         background: transparent;
         border: none;
         cursor: pointer;
@@ -54,6 +54,17 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         background-color: #ffffff;
         border-radius: 2px;
         transition: all 0.3s ease;
+    }
+
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
     }
 
     .nav-menu {
@@ -501,7 +512,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
     }
-     .form-container {
+
+    .form-container {
         flex-direction: column;
     }
 
@@ -541,7 +553,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     /* Style rule for header/navbar */
     
     .navbar {
-        padding: 1em 2em;
+        padding: .5em 1em;
     }
 
     .hamburger {
@@ -549,17 +561,21 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     }
 
     .nav-menu {
+        display: flex;
+        gap: .75em;
         position: static;
         width: auto;
         max-height: none;
-        overflow: visible;
-        border-top: none;
     }
 
     .nav-menu ul {
         flex-direction: row;
         padding: 0;
         gap: 2rem;
+    }
+
+    .nav-link {
+        font-size: .8em;
     }
     
 
