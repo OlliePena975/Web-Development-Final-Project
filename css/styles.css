@@ -18,7 +18,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .navbar {
         background-color: #34a04f;
-        position: sticky;
+        position: fixed;
+        width: 90%;
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -514,7 +515,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         width: 100%;
     }
     /* Style rules for body and img */
-
+    .navbar {
+        width: 95%;
+    }
+    
     body {
         font-size: 18px;
     }
@@ -538,6 +542,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 /* Desktop styles */
 @media screen and (min-width: 992px) {
      .navbar {
+        position: sticky;
+        width: auto;
         padding: .5em 1em;
     }
     
