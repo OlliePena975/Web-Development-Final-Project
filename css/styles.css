@@ -295,6 +295,8 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     #fillourwork {
         object-fit: fill;
+        padding: 0em;
+        width: 100%;
     }
 
     .banner { 
