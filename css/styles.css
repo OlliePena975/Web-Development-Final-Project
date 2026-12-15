@@ -177,6 +177,11 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         height: 8em;
         object-fit: cover;
         margin:0;
+        display: none;
+    }
+
+    .side-image2 {
+        display: block;
     }
 
     .blue-background {
@@ -517,6 +522,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         margin:0;
     }
 
+    .side-image2 {
+        display: none;
+    }
+
     .blue-background {
         width: 100%;
     }
@@ -647,6 +656,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         margin:0;
     }
 
+    .side-image2 {
+        display: none;
+    }
+
     /* Style rules for footer */
 
     .footer-grid {
@@ -677,6 +690,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         flex: 0 0 20%;
         width: 20%;
         height: auto;
+    }
+
+    .side-image2 {
+        display: none;
     }
 
     /* Other */
