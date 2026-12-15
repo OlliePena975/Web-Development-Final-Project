@@ -253,7 +253,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         color: white;
         border-radius: .5em;
         font-family: "Anton", sans-serif;
-        width: 200px;
+        width: 50%;
         margin: 0 auto;
     }
 
