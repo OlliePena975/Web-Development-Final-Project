@@ -56,17 +56,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         transition: all 0.3s ease;
     }
 
-    .hamburger.active .bar:nth-child(1) {
-        transform: translateY(8px) rotate(45deg);
-    }
-
-    .hamburger.active .bar:nth-child(2) {
-        opacity: 0;
-    }
-    .hamburger.active .bar:nth-child(3) {
-        transform: translateY(-8px) rotate(-45deg);
-    }
-
     .nav-menu {
         position: absolute;
         top: 100%;
@@ -74,6 +63,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         background-color: #34a04f;
         max-height: 0;
         overflow: hidden;
+        transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .nav-menu.active {
@@ -91,10 +81,6 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         font-family: "Anton", sans-serif;
         color: #f9fafc;
         text-decoration: none;
-    }
-    
-    .nav-link:hover {
-        color: #fb7e2e;
     }
     
     .on-page-indicator {
@@ -577,6 +563,12 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .nav-link {
         font-size: .8em;
     }
+
+    .nav-link:hover {
+        color: #fb7e2e;
+    }
+
+
     
 
     /* Style rules for main */
