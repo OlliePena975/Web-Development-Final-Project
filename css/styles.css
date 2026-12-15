@@ -255,6 +255,7 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
         font-family: "Anton", sans-serif;
         width: 50%;
         margin: 0 auto;
+        text-align: center;
     }
 
     .button {
