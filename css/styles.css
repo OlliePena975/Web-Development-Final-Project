@@ -535,7 +535,11 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 /* Desktop styles */
 @media screen and (min-width: 992px) {
-
+     .navbar {
+        padding: .5em 1em;
+    }
+    
+    
     /* Style rule for header/navbar */
     
     .navbar {
@@ -632,6 +636,22 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .footer-right-column {
         text-align: right;
         justify-content: flex-end;
+    }
+
+    .form-container {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .form-container .blue-background {
+        order: 0;
+        flex: 1;
+    }
+
+    .side-image {
+        flex: 0 0 20%;
+        width: 20%;
+        height: auto;
     }
 
     /* Other */
