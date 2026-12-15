@@ -555,8 +555,157 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
 
 /* Desktop styles */
-@media screen and (min-width: 992px) {
+@media screen and (min-width: 992px) and (max-width: 1440px) {
      .navbar {
+        position: sticky;
+        width: auto;
+        padding: .5em 1em;
+    }
+    
+    /* Style rule for header/navbar */
+    
+    .navbar {
+        padding: .5em 1em;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .nav-menu {
+        display: flex;
+        gap: .75em;
+        position: static;
+        width: auto;
+        max-height: none;
+    }
+
+    .nav-menu ul {
+        flex-direction: row;
+        padding: 0;
+        gap: 2rem;
+    }
+
+    .nav-link {
+        font-size: .8em;
+    }
+
+    .on-page-indicator {
+        text-decoration: underline;
+        color: white;
+        background-color: transparent;
+    }
+    
+    /* Style rules for main */
+
+    body {
+        font-size: 20px;
+    }
+
+    main h1 {
+        padding: 2em 1em 1em;
+    }
+
+    .container2 {
+        grid-template-columns: 300px 1fr;
+    }
+
+    .double-column {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1em;
+        padding: 2em;
+    }
+
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .double-column-flip {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1em;
+        padding: 2em;
+    }
+
+    .col-one {
+        grid-column: 1;
+    }
+
+    .col-two {
+        grid-column: 2;
+    }
+
+    .triple-column {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5em;
+    }
+
+    .image-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+    .side-image {
+        width: 100%;
+        height: 8em;
+        object-fit: cover;
+        margin:0;
+        display: block;
+    }
+
+    .side-image2 {
+        display: none;
+    }
+
+    /* Style rules for footer */
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* Two equal-width columns */
+    }
+
+    .footer-left-column {
+        text-align: left;
+    }
+
+    .footer-right-column {
+        text-align: right;
+        justify-content: flex-end;
+    }
+
+    .form-container {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .form-container .blue-background {
+        order: 0;
+        flex: 1;
+    }
+
+    .side-image {
+        flex: 0 0 20%;
+        width: 20%;
+        height: auto;
+        display: block;
+    }
+
+    .side-image2 {
+        display: none;
+    }
+
+    /* Other */
+
+}
+
+
+/* Large Desktop Styles */
+@media screen and (min-width: 1441px) {
+    
+    .navbar {
         position: sticky;
         width: auto;
         padding: .5em 1em;
@@ -697,10 +846,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
     .side-image2 {
         display: none;
     }
-
-    /* Other */
-
+    
 }
+
+
 
 /* Style Rules for print */
 @media print {
