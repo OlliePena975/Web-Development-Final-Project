@@ -166,24 +166,25 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, div, img {
 
     .form-container {
         display: flex;
-        flex-direction: row;
-        justify-content: center;
-        width: 100%;
-        padding: 30px;
-        align-items: center;
-        gap: 30px;
+        flex-direction: column;
+        padding: 1em;
+        gap: 1em;
     }
 
     .side-image {
-        width: 20%;
-        height: 1100px;
-        object-fit: cover;   
+        width: 100%;
+        height: 8em;
+        object-fit: cover;
+        margin:0;
     }
 
     .blue-background {
         background-color: #11457a;
         color: #f9fafc;
         padding: 1em 2em;
+    }
+    .form-container .blue-background {
+        order: -1;
     }
 
     .blue-background-block {
